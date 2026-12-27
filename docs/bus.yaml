@@ -1,0 +1,46 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+listens:
+  ovos.tv.peertube.list:
+    does: 'control panel: the channels the user follows'
+    group: read
+    reply: '{items: [{id, name, says}]}'
+  ovos.tv.peertube.add:
+    does: 'control panel: follows a channel, an account, a playlist or a video'
+    group: admin
+    data:
+      link: its address or name
+      name: what to call it
+    reply: '{added: its name} or {error: a label of the page}'
+  ovos.tv.peertube.remove:
+    does: 'control panel: stops following one'
+    group: admin
+    data:
+      id: the channel
+    reply: '{removed}'
+  ovos.tv.peertube.says:
+    does: 'control panel: saves what else a channel can be called'
+    group: admin
+    data:
+      id: the channel
+      says: the names, with commas between them
+    reply: '{saved} or {error: a label of the page}'
+  ovos.tv.peertube.suggested:
+    does: 'control panel: some channels to begin with, without those already followed'
+    group: read
+    reply: '{items: [{id, name, about}]}'
+  ovos.tv.peertube.follow:
+    does: 'control panel: follows one of them'
+    group: admin
+    data:
+      id: the suggestion
+    reply: '{added: its name} or {error: a label of the page}'
+  ovos.local_only.changed:
+    does: asks no server anything while the device keeps to itself
+    data:
+      enabled: true or false
+  ovos.local_only.status.response:
+    does: the same, when somebody asks for the status
+    data:
+      enabled: true or false

@@ -1,0 +1,21 @@
+{
+ "tv_peertube.title": "PeerTube telebistan",
+ "tv_peertube.mine": "Jarraitzen dituzun kanalak",
+ "tv_peertube.remove": "Kendu",
+ "tv_peertube.follow": "Jarraitu kanal bat",
+ "tv_peertube.add": "Gehitu",
+ "tv_peertube.link": "Esteka",
+ "tv_peertube.name": "Izena, esango duzun bezala",
+ "tv_peertube.bad": "Hori ez da PeerTubeko esteka bat.",
+ "tv_peertube.there": "Hori dagoeneko jarraitzen duzu.",
+ "tv_peertube.says": "Eremuan kanalari beste nola dei diezaiokezun dago, komaz bereizita. Emkayk izen bat gaizki entzuten badu, idatzi Emkayk entzun duen bezala.",
+ "tv_peertube.says_save": "Gorde izenak",
+ "tv_peertube.follow_it": "Jarraitu",
+ "tv_peertube.intro": "Jarraitu PeerTube zerbitzari bateko kanal edo erreprodukzio-zerrenda bat, eta bideoak bata bestearen atzetik ikusiko dira. PeerTube software librea da: zerbitzari asko, bakoitza bere jendeak bere arauekin eramana. Bideoak zerbitzariaren beraren erreproduzigailuan erakusten dira, eta zerbitzariak gailuaren interneteko helbidea ikusten du. Emkayk ez du egiaztatzen bideoak haurrentzat egokiak diren.",
+ "tv_peertube.link_hint": "Edozein PeerTube zerbitzaritako kanal, zerrenda edo bideo baten helbidea, edo izena@zerbitzaria.",
+ "tv_peertube.name_hint": "Utzi hutsik kanalaren izena erabiltzeko.",
+ "tv_peertube.suggested": "Hasteko batzuk",
+ "tv_peertube.unreachable": "Han ez du PeerTube zerbitzaririk erantzun. Egiaztatu esteka, eta Emkayk internet erabil dezakeela.",
+ "tv_peertube.empty": "Han ez dago hemen erakuts daitekeen bideorik.",
+ "tv_peertube.not_here": "Bideoa egin duenak ez du nahi beste orri batzuetan erakustea."
+}

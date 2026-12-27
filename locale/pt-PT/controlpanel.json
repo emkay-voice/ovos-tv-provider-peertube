@@ -1,0 +1,21 @@
+{
+ "tv_peertube.title": "PeerTube na televisão",
+ "tv_peertube.mine": "Canais que segues",
+ "tv_peertube.remove": "Tirar",
+ "tv_peertube.follow": "Seguir um canal",
+ "tv_peertube.add": "Acrescentar",
+ "tv_peertube.link": "Ligação",
+ "tv_peertube.name": "Nome, como o vais dizer",
+ "tv_peertube.bad": "Isso não é uma ligação do PeerTube.",
+ "tv_peertube.there": "Esse já segues.",
+ "tv_peertube.says": "No campo está o que mais podes chamar ao canal, com vírgulas entre os nomes. Se o Emkay ouvir mal um nome, escreve-o como o Emkay o ouviu.",
+ "tv_peertube.says_save": "Guardar nomes",
+ "tv_peertube.follow_it": "Seguir",
+ "tv_peertube.intro": "Segue um canal ou uma lista de reprodução num servidor PeerTube, e os vídeos passam um a seguir ao outro. O PeerTube é software livre: muitos servidores, cada um gerido pela sua própria gente com as suas próprias regras. Os vídeos são mostrados no leitor do próprio servidor, que vê o endereço de internet do dispositivo. O Emkay não verifica se os vídeos são adequados para crianças.",
+ "tv_peertube.link_hint": "O endereço de um canal, de uma lista ou de um vídeo em qualquer servidor PeerTube, ou nome@servidor.",
+ "tv_peertube.name_hint": "Deixa vazio para usar o nome do próprio canal.",
+ "tv_peertube.suggested": "Alguns para começar",
+ "tv_peertube.unreachable": "Nenhum servidor PeerTube respondeu aí. Verifica a ligação e se o Emkay pode usar a internet.",
+ "tv_peertube.empty": "Aí não há vídeos que possam ser mostrados aqui.",
+ "tv_peertube.not_here": "Quem fez o vídeo não quer que ele seja mostrado noutras páginas."
+}

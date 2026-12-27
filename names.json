@@ -1,0 +1,79 @@
+{
+ "blender-films": {
+  "": [
+   "blender movies"
+  ],
+  "en": [
+   "blender films"
+  ],
+  "da": [
+   "blender film",
+   "blenderfilm"
+  ],
+  "nb": [
+   "blender filmer"
+  ],
+  "sv": [
+   "blender filmer"
+  ],
+  "de": [
+   "blender filme"
+  ],
+  "nl": [
+   "blender films"
+  ],
+  "fr": [
+   "les films de blender",
+   "films blender"
+  ],
+  "es": [
+   "películas de blender"
+  ],
+  "gl": [
+   "películas de blender"
+  ],
+  "it": [
+   "i film di blender",
+   "film di blender"
+  ],
+  "pt": [
+   "filmes do blender"
+  ],
+  "ca": [
+   "films de blender"
+  ],
+  "eu": [
+   "blender filmak"
+  ]
+ },
+ "blender": {
+  "": [
+   "blender"
+  ],
+  "da": [
+   "blender i dag"
+  ],
+  "de": [
+   "blender heute"
+  ],
+  "nb": [
+   "blender i dag"
+  ],
+  "sv": [
+   "blender idag"
+  ]
+ },
+ "framasoft": {
+  "": [
+   "frama soft"
+  ]
+ },
+ "linux-app-summit": {
+  "": [
+   "linux summit"
+  ],
+  "da": [
+   "linux topmøde"
+  ]
+ }
+}

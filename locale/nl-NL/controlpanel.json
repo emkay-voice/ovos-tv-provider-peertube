@@ -1,0 +1,21 @@
+{
+ "tv_peertube.title": "PeerTube op tv",
+ "tv_peertube.mine": "Kanalen die je volgt",
+ "tv_peertube.remove": "Verwijderen",
+ "tv_peertube.follow": "Een kanaal volgen",
+ "tv_peertube.add": "Toevoegen",
+ "tv_peertube.link": "Link",
+ "tv_peertube.name": "Naam, zoals je die zegt",
+ "tv_peertube.bad": "Dat is geen link naar PeerTube.",
+ "tv_peertube.there": "Die volg je al.",
+ "tv_peertube.says": "In het veld staat hoe je de zender ook kunt noemen, met komma's ertussen. Verstaat Emkay een naam verkeerd, schrijf hem dan zoals Emkay hem hoorde.",
+ "tv_peertube.says_save": "Namen opslaan",
+ "tv_peertube.follow_it": "Volgen",
+ "tv_peertube.intro": "Volg een kanaal of een afspeellijst op een PeerTube-server, en de video's spelen na elkaar. PeerTube is vrije software: veel servers, elk beheerd door eigen mensen met eigen regels. De video's worden getoond in de speler van de server zelf, en de server ziet het internetadres van het apparaat. Emkay controleert niet of de video's geschikt zijn voor kinderen.",
+ "tv_peertube.link_hint": "Het adres van een kanaal, een afspeellijst of een video op een willekeurige PeerTube-server, of naam@server.",
+ "tv_peertube.name_hint": "Laat leeg voor de eigen naam van het kanaal.",
+ "tv_peertube.suggested": "Een paar om mee te beginnen",
+ "tv_peertube.unreachable": "Daar antwoordde geen PeerTube-server. Controleer de link, en of Emkay internet mag gebruiken.",
+ "tv_peertube.empty": "Daar zijn geen video's die hier getoond kunnen worden.",
+ "tv_peertube.not_here": "De maker van de video wil niet dat die op andere pagina's wordt getoond."
+}

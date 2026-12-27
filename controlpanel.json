@@ -1,0 +1,75 @@
+{
+ "controlpanel": 1,
+ "id": "tv-peertube",
+ "title": "tv_peertube.title",
+ "group": "screen",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.tv.peertube.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "tv_peertube.intro"
+  },
+  {
+   "type": "list",
+   "heading": "tv_peertube.mine",
+   "query": "ovos.tv.peertube.list",
+   "key": "id",
+   "title": "{name}",
+   "text": "{name}",
+   "actions": [
+    {
+     "label": "tv_peertube.remove",
+     "send": "ovos.tv.peertube.remove"
+    }
+   ],
+   "rename": {
+    "field": "says",
+    "send": "ovos.tv.peertube.says",
+    "max_length": 200,
+    "label": "tv_peertube.says_save"
+   }
+  },
+  {
+   "type": "text",
+   "text": "tv_peertube.says"
+  },
+  {
+   "type": "list",
+   "heading": "tv_peertube.suggested",
+   "query": "ovos.tv.peertube.suggested",
+   "key": "id",
+   "title": "{name}",
+   "text": "{about}",
+   "actions": [
+    {
+     "label": "tv_peertube.follow_it",
+     "send": "ovos.tv.peertube.follow"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "tv_peertube.follow",
+   "save": {
+    "send": "ovos.tv.peertube.add",
+    "label": "tv_peertube.add"
+   },
+   "fields": [
+    {
+     "name": "link",
+     "label": "tv_peertube.link",
+     "type": "text",
+     "required": true,
+     "hint": "tv_peertube.link_hint"
+    },
+    {
+     "name": "name",
+     "label": "tv_peertube.name",
+     "type": "text",
+     "hint": "tv_peertube.name_hint"
+    }
+   ]
+  }
+ ]
+}

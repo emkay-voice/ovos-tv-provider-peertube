@@ -1,0 +1,21 @@
+{
+ "tv_peertube.title": "PeerTube på tv",
+ "tv_peertube.mine": "Kanaler du følger",
+ "tv_peertube.remove": "Fjern",
+ "tv_peertube.follow": "Følg en kanal",
+ "tv_peertube.add": "Legg til",
+ "tv_peertube.link": "Lenke",
+ "tv_peertube.name": "Navn, slik du vil si det",
+ "tv_peertube.bad": "Det er ikke en lenke til PeerTube.",
+ "tv_peertube.there": "Den følger du allerede.",
+ "tv_peertube.says": "I feltet står hva du også kan kalle kanalen, med komma mellom. Hører Emkay et navn feil, så skriv det slik Emkay hørte det.",
+ "tv_peertube.says_save": "Lagre navn",
+ "tv_peertube.follow_it": "Følg",
+ "tv_peertube.intro": "Følg en kanal eller en spilleliste på en PeerTube-server, og videoene spilles etter hverandre. PeerTube er fri programvare: mange servere, hver drevet av sine egne folk med egne regler. Videoene vises i serverens egen avspiller, og serveren ser enhetens internettadresse. Emkay sjekker ikke om videoene passer for barn.",
+ "tv_peertube.link_hint": "Adressen til en kanal, en spilleliste eller en video på en hvilken som helst PeerTube-server, eller navn@server.",
+ "tv_peertube.name_hint": "La det stå tomt for kanalens eget navn.",
+ "tv_peertube.suggested": "Noen å begynne med",
+ "tv_peertube.unreachable": "Ingen PeerTube-server svarte der. Sjekk lenken, og at Emkay får bruke internett.",
+ "tv_peertube.empty": "Det er ingen videoer der som kan vises her.",
+ "tv_peertube.not_here": "Den som har laget videoen, vil ikke ha den vist på andre sider."
+}

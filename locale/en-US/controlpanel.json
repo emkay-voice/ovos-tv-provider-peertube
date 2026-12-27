@@ -1,0 +1,21 @@
+{
+ "tv_peertube.title": "PeerTube on TV",
+ "tv_peertube.mine": "Channels you follow",
+ "tv_peertube.remove": "Remove",
+ "tv_peertube.follow": "Follow a channel",
+ "tv_peertube.add": "Add",
+ "tv_peertube.link": "Link",
+ "tv_peertube.name": "Name, as you will say it",
+ "tv_peertube.bad": "That is not a link to PeerTube.",
+ "tv_peertube.there": "You follow that one already.",
+ "tv_peertube.says": "In the box is what else you can call the channel, with commas between. If Emkay hears a name wrong, write it as Emkay heard it.",
+ "tv_peertube.says_save": "Save names",
+ "tv_peertube.follow_it": "Follow",
+ "tv_peertube.intro": "Follow a channel or a playlist on a PeerTube server, and its videos play one after the other. PeerTube is free software: many servers, each run by its own people with its own rules. The videos are shown in the server's own player, and the server sees the device's internet address. Emkay doesn't check whether the videos suit children.",
+ "tv_peertube.link_hint": "The address of a channel, a playlist or a video on any PeerTube server, or name@server.",
+ "tv_peertube.name_hint": "Leave it empty for the channel's own name.",
+ "tv_peertube.suggested": "Some to begin with",
+ "tv_peertube.unreachable": "No PeerTube server answered there. Check the link, and that Emkay may use the internet.",
+ "tv_peertube.empty": "There are no videos there that can be shown here.",
+ "tv_peertube.not_here": "Whoever made the video doesn't want it shown on other pages."
+}

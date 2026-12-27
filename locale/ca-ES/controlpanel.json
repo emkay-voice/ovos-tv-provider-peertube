@@ -1,0 +1,21 @@
+{
+ "tv_peertube.title": "PeerTube a la tele",
+ "tv_peertube.mine": "Canals que segueixes",
+ "tv_peertube.remove": "Treu",
+ "tv_peertube.follow": "Segueix un canal",
+ "tv_peertube.add": "Afegeix",
+ "tv_peertube.link": "Enllaç",
+ "tv_peertube.name": "Nom, tal com el diràs",
+ "tv_peertube.bad": "Això no és un enllaç de PeerTube.",
+ "tv_peertube.there": "Aquest ja el segueixes.",
+ "tv_peertube.says": "Al camp hi ha com més pots anomenar el canal, separat per comes. Si l'Emkay sent malament un nom, escriu-lo com l'ha sentit.",
+ "tv_peertube.says_save": "Desa els noms",
+ "tv_peertube.follow_it": "Segueix",
+ "tv_peertube.intro": "Segueix un canal o una llista de reproducció en un servidor PeerTube, i els vídeos passen l'un rere l'altre. PeerTube és programari lliure: molts servidors, cadascun portat per la seva gent amb les seves normes. Els vídeos es mostren al reproductor del mateix servidor, que veu l'adreça d'internet del dispositiu. L'Emkay no comprova si els vídeos són adequats per a infants.",
+ "tv_peertube.link_hint": "L'adreça d'un canal, una llista o un vídeo a qualsevol servidor PeerTube, o nom@servidor.",
+ "tv_peertube.name_hint": "Deixa-ho buit per fer servir el nom del canal.",
+ "tv_peertube.suggested": "Uns quants per començar",
+ "tv_peertube.unreachable": "Allà no ha respost cap servidor PeerTube. Comprova l'enllaç i que l'Emkay pugui fer servir internet.",
+ "tv_peertube.empty": "Allà no hi ha vídeos que es puguin mostrar aquí.",
+ "tv_peertube.not_here": "Qui ha fet el vídeo no vol que es mostri en altres pàgines."
+}
