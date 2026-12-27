@@ -135,7 +135,8 @@ class PeerTubeProvider(TVProvider):
         for c in self._mine():
             more = [n for n in self._heard_as(c, lang) if n not in taken][:NAMES_MOST - 1]     # one channel each, the first followed
             taken.update(more)
-            pages = [(PLAYER_PAGE.format(host=c["host"], id=id_), seconds) for id_, seconds in c["videos"]]
+            again = "&loop=1" if len(c["videos"]) == 1 and not c.get("live") else ""       # one alone begins again itself
+            pages = [(PLAYER_PAGE.format(host=c["host"], id=id_) + again, seconds) for id_, seconds in c["videos"]]
             out.append(Channel(id=c["id"], name=c["name"], kind=PLAYER, sender=f"{c['sender']} · {c['host']}",
                                why="Shown in the player PeerTube offers for other pages; the user chose the channel",
                                says=[said(c["name"]), *more], url=pages[0][0], site=f"https://{c['host']}",

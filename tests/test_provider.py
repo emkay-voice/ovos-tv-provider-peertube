@@ -84,6 +84,7 @@ def test_the_other_kinds(tv):
         assert "added" in ask(tv, "add", link=f"https://video.example.org/{link}", name=link[-5:])
     account, playlist, one, live = tv.channels("en-US", "US")
     assert [[s for _, s in c.queue] for c in (account, playlist, one, live)] == [[654], [30], [654], []]
+    assert all("&loop=1&start={at}" in c.queue[0][0] for c in (account, playlist, one)) and "loop" not in live.url
     assert live.url.startswith(f"https://video.example.org/videos/embed/{B}?") and not any(fits(c) for c in (account, playlist, one, live))
 
 
