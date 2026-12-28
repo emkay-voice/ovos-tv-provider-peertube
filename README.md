@@ -1,8 +1,10 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-peertube/main/icon.png' card_color='#BF360C' width='50' height='50' style='vertical-align:bottom'/> PeerTube on TV
 
 Follow a channel or a playlist on any [PeerTube](https://joinpeertube.org) server as a television channel: its videos play one after
-the other, and you change channel by voice. A provider for [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv). Made for
+the other, and you change channel by voice. A provider for [ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv). Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+
+"Play …" works with that alone. [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) adds the rest of a television: "show …", "next channel", what is on, and other rooms.
 
 This is an alpha.
 
@@ -39,7 +41,7 @@ a name wrong, write it as Emkay heard it.
 
 ## Without the control panel
 
-This provider's settings are in the television skill's file, `~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`,
+This provider's settings are in the television's file, `~/.config/mycroft/media_providers/tv.json`,
 under `providers` → `peertube`:
 
 | Setting | Default | What it does |
@@ -69,14 +71,14 @@ For example, to follow Blender Studio:
 }
 ```
 
-OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep the rest. If there already is
+Make the file if it isn't there. If it is, add your lines inside its `{ }` and keep the rest. If there already is
 a `providers` part, put this provider's part inside it. Restart OpenVoiceOS afterwards.
 
 `videos` must have at least one: the video's long ID, which `https://server/api/v1/videos/…` gives as `uuid`, and its length in
 seconds. With `read` as `0` the provider soon reads the newest videos itself and writes them there, except for a single video.
 
-To turn the provider off, write its name in the skill's own `off`:
-[ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv#without-the-control-panel).
+To turn the provider off, write its name in `off` in the same file:
+[ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv#without-the-control-panel).
 
 ## Why it is made like this
 

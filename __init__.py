@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""PeerTube as television channels for ovos-skill-tv: follow a channel or a playlist on any PeerTube server, and its videos play
+"""PeerTube as television channels for ovos-media-provider-tv: follow a channel or a playlist on any PeerTube server, and its videos play
 one after the other. In the server's own player, as PeerTube offers it for other pages. See README.md."""
 import json
 import logging
@@ -21,8 +21,8 @@ import threading
 import time
 from pathlib import Path
 
-from ovos_skill_tv.own import slug
-from ovos_skill_tv.provider import PLAYER, Channel, TVProvider
+from ovos_media_provider_tv.own import slug
+from ovos_media_provider_tv.provider import PLAYER, Channel, TVProvider
 
 LOG = logging.getLogger(__name__)
 BUS = "ovos.tv.peertube."
