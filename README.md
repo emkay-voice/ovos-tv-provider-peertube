@@ -37,6 +37,47 @@ servers at once.
 Then say "show *name*", "next channel" or "stop". In the control panel you can change what else a channel can be called: if Emkay hears
 a name wrong, write it as Emkay heard it.
 
+## Without the control panel
+
+This provider's settings are in the television skill's file, `~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`,
+under `providers` → `peertube`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `channels` | `[]` | The channels you follow: `{"id": …, "name": …, "kind": …, "host": …, "pt": …, "sender": …, "videos": [[…, …]], "read": 0}`. `id` is a short name of your own, different for each, and `name` is what you say. `kind` is `"channel"`, `"account"`, `"list"` or `"video"`, `host` the server, and `pt` what the link calls it. `sender` is who sends it, as it is shown. `says` is a list of what else it may be called, and can be left out |
+
+For example, to follow Blender Studio:
+
+```json
+{
+  "providers": {
+    "peertube": {
+      "channels": [
+        {
+          "id": "blender-studio",
+          "name": "Blender Studio",
+          "kind": "channel",
+          "host": "video.blender.org",
+          "pt": "blender_studio",
+          "sender": "Blender",
+          "videos": [["b29290cc-dc51-4a12-bcb2-2aa5fece7605", 70]],
+          "read": 0
+        }
+      ]
+    }
+  }
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep the rest. If there already is
+a `providers` part, put this provider's part inside it. Restart OpenVoiceOS afterwards.
+
+`videos` must have at least one: the video's long ID, which `https://server/api/v1/videos/…` gives as `uuid`, and its length in
+seconds. With `read` as `0` the provider soon reads the newest videos itself and writes them there, except for a single video.
+
+To turn the provider off, write its name in the skill's own `off`:
+[ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv#without-the-control-panel).
+
 ## Why it is made like this
 
 Every PeerTube server offers a player for other pages, and that is what you see, with nothing on top of it.
