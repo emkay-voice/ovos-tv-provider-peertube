@@ -1,0 +1,17 @@
+{
+ "skill_id": "ovos-tv-provider-peertube.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-tv-provider-peertube",
+ "package_name": "ovos-tv-provider-peertube",
+ "pip_spec": "ovos-tv-provider-peertube",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "PeerTube",
+ "description": "Les chaînes et listes que tu suis sur n’importe quel serveur PeerTube, dans le lecteur du serveur.",
+ "examples": [],
+ "tags": [
+  "emkay",
+  "television",
+  "tv guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-peertube/main/icon.png"
+}
